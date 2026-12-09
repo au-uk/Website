@@ -1,0 +1,60 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.page-header {
+  background-image: linear-gradient(120deg, #ff6b6b, #845ec2);
+}
+
+.main-content {
+  max-width: 760px;
+}
+
+.final-page {
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #845ec2;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.final-page h1 {
+  margin: 0.4rem 0 1rem;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+}
+
+.big-message {
+  font-size: clamp(1.3rem, 4vw, 2rem);
+}
+
+.big-message span {
+  display: block;
+  font-weight: 800;
+}
+
+.prize {
+  max-width: 560px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border: 2px dashed #845ec2;
+  border-radius: 1rem;
+  background: #f7f2ff;
+}
+
+.trophy {
+  font-size: 3rem;
+}
+
+.prize p {
+  margin: 0.5rem 0;
+}
+
+.fine-print {
+  color: #777;
+  font-size: 0.9rem;
+}
